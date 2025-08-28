@@ -1,0 +1,29 @@
+<section class="news-section">
+    <div class="container">
+        <h1>Top News List</h1>
+        <div class="col">
+            <div class="row">
+                @for (news of neweList; track $index) {
+                    <div class="col-lg-4 col-md-12 col-sm-12 col-12">
+                        <div class="card">
+                            <img src="{{news.multimedia[2].url}}" alt="" class="img-fluid">
+                            <div class="blog-details">
+                                <p class="mb-2 tag-1" style="font-size: 13px;">{{news.material_type_facet}},{{news.source}}</p>
+                                <h5  title="{{news.title}}">{{news.title | slice:0:30}}...</h5>
+                                <p class="abstract">{{news.abstract | slice:0:80}}...<a href="{{news.url}}" target="_blank" class="date-p"> Read More</a></p>
+                                <p class="tag"><span>Tag: {{news.des_facet[0]}}</span></p>
+                                <p class="date-p mb-0" title="{{news.byline}}">Created {{news.byline | uppercase}} </p>
+                                <p class="date-p" title="{{news.created_date}}"> <img src="./assest/image/nf12_(262).jpg" style="height: 16px; width: 16px;border-radius: 100%;" alt="date" class="img-fluid"> {{news.created_date | date :'dd/MM/yyyy, hh:mm a'}}</p>
+                            </div>
+                        </div>
+                    </div>
+                }
+                <div class="col-lg-4">
+                    <div class="card">
+    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

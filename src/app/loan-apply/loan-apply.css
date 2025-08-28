@@ -1,0 +1,132 @@
+.loan-top-header{
+    background: url(../../../public/assest/image/loan-img-bg.jpg) no-repeat;
+    background-position: center center;
+    background-size: cover;
+    height: 500px;
+    display:flex;
+    justify-self: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+.load-content-top h1{
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+    font-family: 'Poppins';
+}
+.load-content-top p{
+    font-size: 24px;
+    font-weight: 200;
+    font-style: normal;
+    color: #ffffff;
+    font-family: 'Poppins';
+}
+
+.form-control{
+    color: #b6b6b6;
+    background-color: #f6f6f6;
+    height: 50px;
+    border-radius: 0px;
+    font-size: 14px;
+    margin-bottom: 14px;
+    border: 0px;
+    font-family: 'Urbanist';
+    transition: background-color .2s ease-in-out;
+}
+.form-select{
+    color: #b6b6b6;
+    background-color: #f6f6f6;
+    height: 50px;
+    border-radius: 0px;
+    font-size: 14px;
+    margin-bottom: 14px;
+    border: 0px;
+    font-family: 'Urbanist';
+    transition: background-color .2s ease-in-out;
+}
+.form-loan label{
+    font-family: 'Poppins';
+    font-size: 12px;
+    line-height: 21px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    color: #878787;
+    margin-bottom: 5px;
+}
+.form-loan select option{
+    font-family: "Poppins";
+    font-size: 12px;
+    line-height: 21px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    color: #878787;
+}
+.form-loan .btn{
+    background-color: #cddc39;
+    font-family: 'Poppins', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+    font-size: 14px;
+    line-height: 49px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0px;
+    color: #fff;
+    width: 255px;
+    max-width: 100%;
+}
+input:focus{
+    background: #EBEFA2;
+    box-shadow: none;
+}
+.Gender-group{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+.Gender-group label{
+    margin-bottom: 0px;
+}
+.Gender-group div{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+}
+form p{
+    font-size: 12px;
+    margin-bottom: 10px;
+    margin-top: -10px;
+    text-transform: capitalize;
+}
+.ng-pristine .ng-touched{
+    border: 1px solid red !important;
+}
+@media only screen and (max-width:600px) {
+    .form-loan{
+        padding: 40px 10px;
+    }
+    .form-loan .btn{
+        width: 100%;
+        height: 50px;
+    }
+    .load-content-top h1{
+        font-size: 46px;
+        line-height: 59px;
+    }
+    .load-content-top p{
+        font-size: 19px;
+        font-weight: 200;
+        font-style: normal;
+        color: #ffffff;
+        font-family: "Poppins";
+    }
+}

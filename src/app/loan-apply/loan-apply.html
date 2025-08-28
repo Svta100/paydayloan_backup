@@ -1,0 +1,307 @@
+<section class="loan-top-header">
+    <div class="container">
+        <div class="col">
+            <div class="load-content-top">
+                <h1>
+                    Apply Now
+                </h1>
+                <p>
+                    Fill out an application form 
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="form-loan">
+    <div class="container">
+        <div class="col">
+            <form [formGroup]="loanForm" (ngSubmit)="loanSubmitFrom()">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-12  col-12">
+                        <label for="fname">
+                             Loan Amount* 
+                        </label>
+                        <input type="number" name="fname"  class="form-control" placeholder="Loan Amount (£) *" formControlName="amount" required >
+                        @if (loanForm.controls['amount'].touched && !loanForm.controls['amount'].valid) {
+                            <p [ngClass]="'text-danger'">Loan Amount are Missing</p>
+                        }
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12  col-12">
+                        <label >
+                            Purpose of Loan*
+                        </label>
+                        <select class="form-select" formControlName="typeLoan" required>
+                            <option value="" selected>Choose Purpose</option>
+                            <option value="Business">Business</option>
+                            <option value="Car Purchase">Car Purchase</option>
+                            <option value="Holiday">Holiday</option>
+                            <option value="Home Purchase">Home Purchase</option>
+                            <option value="Investments">Investments</option>
+                            <option value="Payday Loan">Payday Loan</option>
+                            <option value="Wedding">Wedding</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        @if (loanForm.controls['typeLoan'].touched && !loanForm.controls['typeLoan'].valid) {
+                            <p [ngClass]="'text-danger'">Loan Purpose are Missing</p>
+                        }
+                    </div>
+                    <div class="col-12">
+                        <div>
+                            <label>Choose Gender</label><br>
+                            <div [ngClass]="'Gender-group'">
+                                <div>
+                                    <input type="radio" name="gender" value="male" formControlName="gender" required>
+                                    <label for="male" class="mb-0">Male</label>
+                                 </div>
+                                 <div>
+                                    <input type="radio" name="gender" value="female" formControlName="gender" required>
+                                    <label for="female" class="mb-0">Female</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12  col-12">
+                        <label >
+                            First Name* 
+                        </label>
+                        <input type="text" class="form-control" placeholder="Your First Name " formControlName="fname" required>
+                        @if (loanForm.controls['fname'].touched && !loanForm.controls['fname'].valid ) {
+                            <p [ngClass]="'text-danger'">First Name are missing</p>
+                        }
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12  col-12">
+                        <label >
+                            Last Name* 
+                        </label>
+                        <input type="text" class="form-control" placeholder=" Last Name* " formControlName="lname" required>
+                        @if(loanForm.controls['lname'].touched && !loanForm.controls['lname'].valid){
+                            <p [ngClass]="'text-danger'">last Name are missing</p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Email* 
+                        </label>
+                        <input type="email" class="form-control" placeholder="Your  Email*" formControlName="email" required>
+                        @if (loanForm.controls['email'].touched && !loanForm.controls['email'].valid) {
+                            <p [ngClass]="'text-danger'">email  are missing</p>
+                        }
+                        
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Phone* 
+                        </label>
+                        <input type="number" class="form-control" placeholder="Your  Phone* " formControlName="phone" required>
+                        @if (loanForm.controls['phone'].touched && !loanForm.controls['phone'].valid) {
+                            <p [ngClass]="'text-danger'"> phone number are missing</p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Date of Birth* 
+                        </label>
+                        <input type="date" class="form-control" placeholder=" Date of Birth* " formControlName="dob" required>
+                        @if (loanForm.controls['dob'].touched && !loanForm.controls['dob'].valid) {
+                            <p [ngClass]="'text-danger'"> Date of Birth  are missing</p>
+                        }
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12  col-12">
+                        <label >
+                            Marital Status* 
+                        </label>
+                        <select class="form-select" formControlName="marriedStatus">
+                            <option value="" selected>Choose Purpose</option>
+                            <option value="Co-Habiting">Co-Habiting</option>
+                            <option value="Married">Married</option>
+                            <option value="Single">Single</option>
+                            <option value="Separated">Separated</option>
+                            <option value="Divorced">Divorced</option>
+                            <option value="Civil Union">Civil Union</option>
+                            <option value="Widowed">Widowed</option>
+                            <option value="Partner">Partner</option>
+                        </select>
+                        @if (loanForm.controls['marriedStatus'].touched && !loanForm.controls['marriedStatus'].valid) {
+                            <p [ngClass]="'text-danger'"> please select Marital Status</p>
+                        }
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-12  col-12">
+                        <label >
+                            Number of Dependants * 
+                        </label>
+                        <select class="form-select" formControlName="numberDependent">
+                            <option value="" selected>Choose Purpose</option>
+                            <option value="0 Dependant">0  Dependant</option>
+                            <option value="1 Dependant">1 Dependant</option>
+                            <option value="2 Dependant">2 Dependant</option>
+                            <option value="3 Dependant">3 Dependant</option>
+                            <option value="4 Dependant">4 Dependant</option>
+                            <option value="5+ Dependant">5+ Dependant</option>
+                        </select>
+                        @if (loanForm.controls['numberDependent'].touched && !loanForm.controls['numberDependent'].valid) {
+                            <p [ngClass]="'text-danger'"> please select  Number of Dependants </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            House Name/Number * 
+                        </label>
+                        
+                        <input type="text" class="form-control" placeholder=" House Name/Number * " formControlName="houseNumber" required>
+                        @if (loanForm.controls['houseNumber'].touched && !loanForm.controls['houseNumber'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter house number </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Homeowner Status * 
+                        </label>
+                        
+                        <input type="text " class="form-control" placeholder=" Homeowner Status *  " formControlName="houseOwner" required>
+                        @if (loanForm.controls['houseOwner'].touched && !loanForm.controls['houseOwner'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter  house Owner </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Time at Address * 
+                        </label>
+                        
+                        <input type="text" class="form-control" placeholder="  Time at Address *  " formControlName="timeAddres" required>
+                        @if (loanForm.controls['timeAddres'].touched && !loanForm.controls['timeAddres'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter Time at Address </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Employment Status * 
+                        </label>
+                        <select class="form-select" formControlName="employment">
+                            <option value="none" selected>Choose Option</option>
+                            <option value="Full Time Employed">Full Time Employed</option>
+                            <option value="Self Employed">Self Employed</option>
+                            <option value="Temporarily Employed">Temporarily Employed</option>
+                            <option value="Student">Student</option>
+                            <option value="Disability">Disability</option>
+                            <option value="Unemployed">Unemployed</option>
+                        </select>
+                        @if (loanForm.controls['employment'].touched && !loanForm.controls['employment'].valid) {
+                            <p [ngClass]="'text-danger'"> please select Employment Status  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Employment Industry * 
+                        </label>
+                        
+                        <input type="text " class="form-control" placeholder="Employment Industry *"  formControlName="employmentIndustry" required>
+                        @if (loanForm.controls['employmentIndustry'].touched && !loanForm.controls['employmentIndustry'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter Employment Industry  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Employer Name * 
+                        </label>
+                        
+                        <input type="text" class="form-control" placeholder="Employer Name *" formControlName="employerName" required>
+                        @if (loanForm.controls['employerName'].touched && !loanForm.controls['employerName'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter employerName  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Work Phone Number *
+                        </label>
+                    
+                       <input type="number" class="form-control" placeholder=" Work Phone Number * " formControlName="workPhone" required>
+                       @if (loanForm.controls['workPhone'].touched && !loanForm.controls['workPhone'].valid) {
+                        <p [ngClass]="'text-danger'"> please enter work Phone number  </p>
+                       }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Length of Employment
+                        </label>
+                        
+                        <input type="text " class="form-control" placeholder=" Length of Employment " formControlName="lengthEmployee" required>
+                        @if (loanForm.controls['lengthEmployee'].touched && !loanForm.controls['lengthEmployee'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter length of Employee  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            Monthly Income (£) *
+                        </label>
+                        
+                        <input type="number" class="form-control" placeholder=" Monthly Income (£) *" formControlName="totalIncome" required>
+                        @if (loanForm.controls['totalIncome'].touched && !loanForm.controls['totalIncome'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter your Monthly Income  </p>
+                        }
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                           Address*
+                        </label>
+                        
+                        <input type="text " class="form-control" placeholder="Address*" formControlName="address" required>
+                        @if (loanForm.controls['address'].touched && !loanForm.controls['address'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter your address  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                           Land Mark
+                        </label>
+                        
+                        <input type="text" [name] class="form-control" placeholder="Land Mark*" formControlName="landmark" required>
+                        @if (loanForm.controls['landmark'].touched && !loanForm.controls['landmark'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter your land mark  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                            City
+                        </label>
+                        
+                        <input type="text" class="form-control" placeholder="City*" formControlName="city" required>
+                        @if (loanForm.controls['city'].touched && !loanForm.controls['city'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter your land mark  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                           Police Station
+                        </label>
+                        <input type="text" class="form-control" placeholder="Police Station*" formControlName="policeStation" required>
+                        @if (loanForm.controls['policeStation'].touched && !loanForm.controls['policeStation'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter your land mark  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12">
+                        <label >
+                           State
+                        </label>
+                        <input type="text" class="form-control" placeholder="State*" formControlName="state" required>
+                        @if (loanForm.controls['state'].touched && !loanForm.controls['state'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter your state name  </p>
+                        }
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12 ">
+                        <label >
+                           PinCode
+                        </label>
+                        <input type="number" class="form-control" placeholder="Zip code*" formControlName="zipcode" required>
+                        @if (loanForm.controls['zipcode'].touched && !loanForm.controls['zipcode'].valid) {
+                            <p [ngClass]="'text-danger'"> please enter your state name  </p>
+                        }
+                    </div>        
+                    <div class="col-lg-4 col-md-4 col-sm-12  col-12 align-self-center">
+                        <button class="btn" [disabled]="loanForm.invalid">Submit form</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>

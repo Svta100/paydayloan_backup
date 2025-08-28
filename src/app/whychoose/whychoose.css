@@ -1,0 +1,118 @@
+.why-choose-title h2{
+    font-size: 36px;
+    line-height: 38px;
+    font-weight: 300;
+    font-style: normal;
+    text-align: center;
+    color: #212121;
+}
+.why-choose-title p{
+    font-weight: 600;
+    font-style: normal;
+    color: #3e467b;
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 14px;
+}
+.why-choose-title{
+    margin-bottom: 60px;
+}
+
+.why-chhose-sect .card h5{
+    font-family: 'Urbanist';
+    font-size: 24px;
+    line-height: 30px;
+    font-weight: normal;
+    font-style: normal;
+    text-transform: none;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+.why-chhose-sect .card p{
+    color: #878787;
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    font-family: 'Poppins';
+}
+.why-chhose-sect .card a{
+    font-family: 'Urbanist';
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #3e467b;
+}
+.why-chhose-sect .card{
+    padding: 50px 40px;
+    width: 327px;
+    border: 0px;
+    border-color: #b6b6b6;
+    background-color: #f6f6f6;
+    border-radius: 0px;
+    max-width: 100%;
+    margin: auto;
+    position: relative;
+}
+
+.why-chhose-sect .card:before {
+    content: "\20B9";
+    font-size: 21px;
+    line-height: 60px;
+    width: 60px;
+    height: 60px;
+    border-width: 0px;
+    -webkit-border-radius: 50%;
+    border-radius: 50%;
+    color: #ffffff;
+    background-color: #cddc39;
+    padding: 1px 22px;
+    position: absolute;
+    top: 0px;
+    left: -38px;
+    bottom: 0px;
+    margin: auto;
+}
+@media only screen and (max-width: 900px) and (min-width: 600px) {
+    .why-chhose-sect .card{
+        margin-bottom: 24px;
+    }
+    .why-chhose-sect{
+        padding: 45px 0px 20px;
+    }
+    .why-choose-title{
+        margin-bottom: 30px;
+    }
+}
+@media only screen and (max-width: 600px) {
+    .why-chhose-sect{
+        padding: 40px 0px 12px;
+    }
+    .why-choose-title h2 {
+        font-size: 30px;
+        line-height: 38px;
+        font-weight: 300;
+        font-style: normal;
+        text-align: center;
+        color: #212121;
+    }
+    .why-chhose-sect .card{
+        padding: 36px 29px;
+        width: 278px;
+        border: 0px;
+        border-color: #b6b6b6;
+        background-color: #f6f6f6;
+        border-radius: 0px;
+        max-width: 100%;
+        margin: auto;
+        position: relative;
+        margin-bottom: 28px;
+    }
+    .why-chhose-titel {
+        margin-bottom: 42px;
+        padding: 0px 22px;
+    }
+}

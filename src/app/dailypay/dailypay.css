@@ -1,0 +1,107 @@
+.paydaily-section{
+    background: url(../../../public/assest/image/how-it-works-background.jpg) no-repeat;
+    background-size:cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+.paydaily-section .card{
+    background: transparent;
+    border: 0;
+    border-radius: 0px;
+    padding: 30px 60px 0px;
+    width: 465px;
+    max-width: 100%;
+    margin: auto;
+    position: relative;
+}
+.paydaily-section .card::before{
+    content: "\2713";
+    position: absolute;
+    left: 11px;
+    top: 26px;
+    width: 28px;
+    color: #CDDC44;
+    font-family: system-ui;
+    font-size: 16px;
+    border: 1px solid #CDDC44;
+    border-radius: 100%;
+    padding: 1px 7px;
+}
+.paydaily-section .card h5{
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    margin-bottom: 20px;
+}
+.paydaily-section .card p{
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color:#fff;
+}
+
+.paydaily-section h1{
+    color: #ffffff;
+    font-family: 'Poppins';
+    font-size: 36px;
+    line-height: 42px;
+    font-weight: 400;
+    font-style: normal;
+    text-transform: none;
+    text-align: center;
+    margin-bottom: 24px;
+}
+@media only screen and (max-width: 600px) {
+    .paydaily-section{
+        padding: 24px 10px;
+    }
+    .paydaily-section h1{
+        color: #ffffff;
+        font-family: "Poppins";
+        font-size: 30px;
+        line-height: 42px;
+        font-weight: 400;
+        font-style: normal;
+        text-transform: none;
+        text-align: center;
+        margin-bottom: 24px;
+    }
+    .paydaily-section .card{
+        background: transparent;
+        border: 0;
+        border-radius: 0px;
+        padding: 20px 35px 0px;
+        width: 480px;
+        max-width: 100%;
+        margin: auto;
+        position: relative;
+    }
+    .paydaily-section .card::before{
+        content: "\2713";
+        position: absolute;
+        left: -5px;
+        top: 19px;
+        width: 28px;
+        color: #CDDC44;
+        font-family: system-ui;
+        font-size: 16px;
+        border: 1px solid #CDDC44;
+        border-radius: 100%;
+        padding: 1px 7px;
+    }
+    .paydaily-section .card h5{
+        font-size: 16px;
+        line-height: 22px;
+        font-weight: 600;
+        font-style: normal;
+        text-transform: uppercase;
+        text-decoration: none;
+        color: #fff;
+        margin-bottom: 10px;
+    }
+}

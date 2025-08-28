@@ -1,0 +1,12 @@
+.error-section{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 80vh;
+
+}
+.error-content h1{
+    color: #cddc39;
+    font-size: 50px;
+}

@@ -1,0 +1,95 @@
+.secivees-step h1{
+    font-family: 'Poppins';
+    font-size: 36px;
+    line-height: 38px;
+    font-weight: normal;
+    font-style: normal;
+    text-align: center;
+}
+.secivees-step p{
+    font-family: 'Poppins';
+    font-size: 16px;
+    font-weight: 500;
+    font-style: normal;
+    color: #3e467b;
+    text-align: center;
+    text-transform: uppercase;
+}
+.secivees-step .card{
+    background: #f6f6f6;
+    border-radius: 0px;
+    border: 0px;
+    padding: 20px 20px;
+    margin-top: 60px;
+}
+
+.secivees-step .card h4{
+    font-family: 'Poppins';
+    font-size: 24px;
+    line-height: 30px;
+    font-weight: normal;
+    font-style: normal;
+    text-transform: none;
+    text-decoration: none;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.setploan-card p{
+    font-family: 'Poppins';
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color: #878787;
+    text-transform: capitalize;
+}
+.setploan-card a{
+    color: #3e467b;
+    text-align: center;
+    text-decoration: none;
+    font-family: 'Poppins';
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    text-align: center;
+    display: block;
+}
+.setploan-card{
+    padding-top: 30px;
+}
+
+.secivees-step .card img {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    display: block;
+    position: absolute;
+    top: -34px;
+    right: 0px;
+    left: 0px;
+}
+@media only screen and (max-width:600px) {
+    .secivees-step h1{
+        font-family: "Poppins";
+        font-size: 28px;
+        line-height: 38px;
+        font-weight: normal;
+        font-style: normal;
+        text-align: center;
+    }
+    .secivees-step .card{
+        background: #f6f6f6;
+        border-radius: 0px;
+        border: 0px;
+        padding: 20px 20px;
+        margin-top: 60px;
+        width: 327px;
+        margin: auto;
+        margin-top: 60px;
+    }
+    .secivees-step{
+        padding: 40px 0px;
+    }
+}
