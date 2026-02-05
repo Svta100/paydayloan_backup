@@ -1,0 +1,123 @@
+.step-title-content h1{
+    font-family: 'Urbanist';
+    font-size: 46px;
+    font-weight: normal;
+    font-style: normal;
+    color: #3e467b;
+    margin:40px 0px
+}
+.step-title-content h2{
+    font-family: 'Poppins';
+    font-size: 28px;
+    line-height: 34px;
+    font-weight: normal;
+    font-style: normal;
+    text-transform: none;
+    text-decoration: none;
+    margin-bottom: 24px;
+}
+.step-title-content p{
+    font-family: 'Poppins';
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+}
+.step-title-content{
+    width: 432px;
+    max-width: 100%;
+    margin: auto;
+}
+.loanrate p{
+    font-family: 'Poppins';
+    font-size: 24px;
+    line-height: 33px;
+    font-weight: normal;
+    font-style: normal;
+    text-transform: none;
+    text-align: center;
+    width: 1122px;
+    max-width: 100%;
+    margin: auto;
+    text-align: center;
+    color:#fff;
+}
+.loanrate .btn-purple{
+    font-size: 16px;
+    line-height: 55px;
+    font-weight: 500;
+    font-style: normal;
+    padding-right: 65px;
+    padding-left: 65px;
+    border-style: solid;
+    background-color: #3e467b;
+    color: #ffffff;
+    transition: all .3s ease-in-out;
+    display: flex;
+    align-items: center;
+    width: 237px;
+    max-width: 100%;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 20px;
+    color: #fff;
+}
+.loanrate .btn-purple:hover{
+    background-color: #ffffff;
+    color: #3e467b;
+}
+
+@media only screen and (max-width:600px){
+    .how-top-title h1{
+        font-family: "Poppins";
+        font-size: 44px;
+        line-height: 54px;
+        font-weight: normal;
+        font-style: normal;
+        color: #ffffff;
+        letter-spacing: 3px;
+    }
+    .how-it-header{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 550px;
+    }
+    .step-one-section .col .img-fluid {
+        max-width: 100%;
+        height: auto;
+        width: 252px;
+    }
+    .step-one-section{
+        padding: 40px 0px;
+    }
+    .step-title-content{
+        padding: 0px 10px;
+    }
+    .step-title-content h1 {
+        font-family: "Urbanist";
+        font-size: 36px;
+        font-weight: normal;
+        font-style: normal;
+        color: #3e467b;
+        margin: 20px 0px;
+    }
+    .step-title-content h2 {
+        font-family: "Poppins";
+        font-size: 24px;
+        line-height: 34px;
+        font-weight: normal;
+        font-style: normal;
+        text-transform: none;
+        text-decoration: none;
+        margin-bottom: 15px;
+    }
+    section{
+        padding: 40px 0px;
+    }
+    .loanrate p {
+        font-family: "Poppins";
+        font-size: 18px;
+        line-height: 27px;
+    }  
+}

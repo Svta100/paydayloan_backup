@@ -1,0 +1,51 @@
+<div class="money-main-box">
+    <div class="moneybox">
+        <div>
+            <h2 class="cmsmasters_heading">
+                How much do you need?
+            </h2>
+            <h6 class="cmsmasters_headingh6">
+                You could get up to $5000!*
+            </h6>
+            <img src="./assest/image/payments-1.png" alt="">
+        </div>
+        <div class="money-from">
+            <!-- <form action="" method="post"> -->
+               <div class="row">
+                <div class="col-12 col-lg-6 col-md-12 col-sm-12">
+                    <div>
+                        <label>Amount of money (INR) </label>
+                        <input type="number" [(ngModel)]="getAmount" (input)="amount($event)" class="form-control" placeholder="Enter Amounts">
+                    </div>
+                    <div>
+                        <label>Rate*</label>
+                        <input type="number"  [(ngModel)]="annualRate" (input)="getYearRate($event)"  class="form-control" placeholder="Enter Years">
+                    </div>
+                    <div>
+                        <label>How long for?</label>
+                        <input type="number"  [(ngModel)]="getYear" (input)="getYearAmount($event)"  class="form-control" placeholder="Enter Years">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 col-md-12 col-sm-12">
+                    <div>
+                        <label>Interest amount </label>
+                        <input type="text" value="{{interestAmount}}"  class="form-control" disabled [style]="bgclor">
+                    </div>
+                    <div>
+                        <label>Total amount payable </label>
+                        <input type="text" value="{{totalAmount}}" class="form-control" disabled [style]="bgclor">
+                    </div>
+                    <div>
+                        <label>EMI Month </label>
+                        <input type="text" value="{{emi}}" class="form-control" disabled [style]="bgclor">
+                    </div>
+                </div>
+                <div class="col-12">
+                   <button type="submit" class="btn btn-purple" routerLink="/apply">Get your loan now!</button>
+                </div>
+               </div>
+            <!-- </form> -->
+        </div>
+    </div>
+</div>
+<router-outlet></router-outlet>

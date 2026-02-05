@@ -1,0 +1,193 @@
+.how-it-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 460px;
+}
+.how-top-title{
+    text-align: center;
+}
+.how-top-title h1{
+    font-family: 'Poppins';
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+    letter-spacing: 3px;
+}
+.how-top-title p{
+    font-family: 'Poppins';
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+}
+.left-about-side h5{
+    margin-bottom: 25px;
+    color: #212121;
+    font-family: 'Poppins', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.left-about-side p{
+    color: #878787;
+    font-family: 'Poppins', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.left-about-side h6{
+    background: #3e467b;
+    color: #fff;
+    width: fit-content;
+    padding: 4px 10px;
+    font-size: 13px;
+    cursor: pointer;
+}
+.allList{
+    display: flex;
+    gap: 17px;
+    flex-wrap: wrap-reverse;
+    padding: 0px 25px;
+}
+.about-cate{
+    padding: 0px 25px;
+}
+.left-about-side{
+    padding: 20px 0px;
+}
+.news-heading-and-p h2{
+    font-family: 'Poppins', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+    font-size: 28px;
+    line-height: 34px;
+    font-weight: 500;
+    font-style: normal;
+    text-transform: none;
+    text-decoration: none;
+    color: #212121;
+}
+.news-main-list a{
+    text-decoration: none;
+}
+.news-list h1{
+    font-size: 40px;
+    line-height: 36px;
+    font-weight: 600;
+    font-style: normal;
+    margin-bottom: 18px;
+    color: #3e467b;
+    margin-bottom: 24px;
+}
+
+.main-news-list{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-bottom: 1px solid gray;
+    position: relative;
+}
+.news-heading-and-p .nameby{
+    font-family: 'Poppins', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+    font-size: 12px;
+    line-height: 21px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    color: #3e467b;
+    margin-bottom: 0px;
+    background: #3e467b;
+    color: #fff;
+    width: fit-content;
+    padding: 4px 10px;
+    cursor: pointer;
+
+}
+.news-image img{
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+.news-main-list{
+    margin-bottom: 24px;
+}
+.date-publish h3{
+    font-family: "Poppins", Arial, Helvetica, "Nimbus Sans L", sans-serif;
+    font-size: 12px;
+    line-height: 21px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    color: #878787;
+    margin-bottom: 5px;
+}
+.news-heading-and-p h6{
+    font-family: "Poppins", Arial, Helvetica, "Nimbus Sans L", sans-serif;
+    font-size: 12px;
+    line-height: 21px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: capitalize;
+    color: #878787;
+    background: #3e467b;
+    color: #fff;
+    width: fit-content;
+    padding: 4px 10px;
+    /* font-size: 13px; */
+    cursor: pointer;
+}
+.news-heading-and-p p{
+    color: #878787;
+    font-family: 'Poppins', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color: #3e467b;
+}
+.count{
+    position: absolute;
+    background: #BEC754;
+    width: fit-content;
+    padding: 7px 12px;
+    border-radius: 0%;
+    margin-bottom: 0px;
+    color: #fff;
+    left: 0px;
+    top: 0px;
+}
+@media only screen and (max-width: 600px){
+    .main-news-list{
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 0px 12px;
+    }
+    .news-list{
+        padding: 40px 0px;
+    }
+    .news-list h1{
+        font-size: 32px;
+        line-height: 36px;
+        font-weight: 600;
+        font-style: normal;
+        margin-bottom: 18px;
+        color: #3e467b;
+        margin-bottom: 24px;
+    }
+    .how-top-title h1{
+        font-family: "Poppins";
+        font-size: 40px;
+        line-height: 55px;
+        font-weight: normal;
+        font-style: normal;
+        color: #ffffff;
+        letter-spacing: 0px;
+    }
+}

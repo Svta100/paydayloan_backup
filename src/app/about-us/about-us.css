@@ -1,0 +1,302 @@
+.about-header-top{
+    height: 540px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.about-header-top h1{
+    font-family: 'Urbanist';
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+}
+.about-header-top p{
+    font-family: 'Urbanist';
+    font-size: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+}
+.loan-card div{
+    padding: 25px 20px;
+    text-align: center;
+    position: relative;
+}
+.loan-card div::after {
+    content: "";
+    background: #fff;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    width: 25px;
+    top: -12px;
+    height: 25px;
+    margin: auto;
+    z-index: 3;
+    transform: rotate(45deg);
+    transition: all .5s;
+}
+.loan-card:hover div::after {
+    background: #cddc39;
+}
+.loan-card:hover{
+    background: #cddc39;
+}
+
+.why-choose-pepole .card{
+    border: 0px;
+    background: #fff;
+    position: relative;
+    border-radius: 0px;
+    margin-bottom: 24px;
+    filter: drop-shadow(9px 9px 9px #3e467bb8);
+}
+.why-choose-pepole{
+    background: #F3F3F3;
+    padding-bottom: 40px;
+}
+.loan-card h6{
+    font-family: 'Poppins';
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    text-transform: none;
+    text-decoration: none;
+    color: #212121;
+}
+.loan-card p{
+    font-family: 'Poppins';
+    font-size: 12px;
+    line-height: 21px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    color: #3e467b;
+    margin-bottom: 0px;
+}
+.loan-card:hover p{
+    color: #fff;
+}
+.loan-card:hover h6{
+    color: #fff;
+}
+.loan-card img{
+    position: relative;
+}
+
+.loan-card img::before {
+    content: "";
+    background: #3e467bb8;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.why-chhose-titel h1{
+    font-size: 36px;
+    line-height: 38px;
+    font-weight: normal;
+    font-style: normal;
+    color: #212121;
+}
+.why-chhose-titel p{
+    font-size: 14px;
+    line-height: normal;
+    font-weight: 600;
+    font-style: normal;
+    color: #3e467b;
+    text-transform: uppercase;
+}
+.why-chhose-titel{
+    text-align: center;
+}
+.why-chhose-titel{
+    margin-bottom: 60px;
+}
+.card{
+    transition: 0.5s ease;
+}
+.why-choose-pepole .row:hover > :not(:hover){
+    opacity: 0.5;
+    
+}
+.card:hover{
+    transform: scale(1.03);
+    background: #3e467bb0;
+}
+.ceo-qouats-main{
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    background-color: #f6f6f6;
+    position: relative;
+    
+}
+.ceo-qouats{
+    padding: 20px;
+    position: relative;
+    padding: 10px 20px 30px 80px;
+}
+.ceo-qouats p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    color: #3e467b;
+    font-family: 'Poppins';
+}
+.ceo-qouats:before {
+    content: '\201c';
+    display: block;
+    position: absolute;
+    height: 100px;
+    width: 30px;
+    font-size: 102px;
+    line-height: 125px;
+    top: -13px;
+    left: 15px;
+    color: #cddc39;
+}
+.ceo-details-name-img{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+.ceo-details-name h5{
+    color: #cddc39;
+    font-family: 'Poppins';
+    font-size: 24px;
+    line-height: 30px;
+    font-weight: 300;
+    font-style: normal;
+    text-transform: none;
+    text-decoration: none;
+    margin-bottom: 0px;
+}
+.ceo-details-name h6{
+    color: #212121;
+    font-family: 'Poppins';
+    font-size: 12px;
+    line-height: 30px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+.ceo-details-name-img img{
+    height: 75px;
+    width: 75px;
+    border-radius: 100%;
+}
+.welocome-title h1{
+    color: #212121;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 500;
+    font-family: 'Urbanist';
+    letter-spacing: 1px;
+}
+.welocome-title p{
+    font-weight: 600;
+    font-style: normal;
+    color: #3e467b;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 500;
+}
+.welocome-title{
+    margin-bottom: 60px;
+}
+.about-content-left h2 span{
+    font-style: normal;
+    color: #3e467b;
+    text-transform: capitalize;
+    font-size: 24px;
+    font-weight: 300;
+}
+.about-content-left h2{
+    font-style: normal;
+    color: #212121;
+    text-transform: capitalize;
+    font-size: 24px;
+    font-weight: 300;
+}
+.about-content-left p{
+    font-family: 'Poppins';
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color: #878787;
+}
+.about-content-left{
+    padding: 0px 40px;
+    margin-bottom: 20px;
+}
+@media only screen and (max-width: 600px) {
+    .about-welcome-top{
+        padding: 40px 0px;
+    }
+    .welocome-title h1{
+        color: #212121;
+        text-align: center;
+        font-size: 30px;
+        font-weight: 500;
+        font-family: "Urbanist";
+        letter-spacing: 1px;
+        padding: 3px 21px;
+    }
+    .about-welcome-top p{
+        padding: 0px 20px;
+    }
+    .welocome-title{
+        margin-bottom: 24px;
+    }
+    .ceo-qouats-main{
+        padding: 16px;
+        position: relative;
+        overflow: hidden;
+        background-color: #f6f6f6;
+        position: relative;
+    }
+    .ceo-qouats {
+        padding: 20px;
+        position: relative;
+        padding: 10px 20px 15px 45px;
+    }
+    .ceo-details-name-img{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+    .about-header-top h1{
+        font-family: "Urbanist";
+        font-size: 48px;
+        line-height: 50px;
+        font-weight: normal;
+        font-style: normal;
+        color: #ffffff;
+    }
+    .why-choose-pepole .card{
+        width: 330px;
+        max-width: 100%;
+        margin: auto;
+        margin-bottom: 24px;
+    }
+    .why-chhose-titel {
+        margin-bottom: 36px;
+    }
+    .why-choose-pepole {
+        background: #F3F3F3;
+        padding-bottom: 5px;
+        padding-top: 35px;
+    }
+    
+}

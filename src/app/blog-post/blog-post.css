@@ -1,0 +1,107 @@
+.news-section{
+    background: url(../../../public/assest/image/green-poly-background.jpg) no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 80px 0px;
+}
+.card{
+    border-radius: 0px;
+    border: 0px;
+    filter: drop-shadow(9px 9px 9px #3e467bb8);
+    position: relative;
+    margin-bottom: 24px;
+    
+}
+.blog-details {
+    padding: 22px 20px 0px;
+    position: static;
+}
+
+.tag{
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+.blog-details h5{
+    font-family: Poppins;
+    font-size: 19px;
+    line-height: 24px;
+    font-weight: 500;
+    font-style: normal;
+    text-transform: none;
+    text-decoration: none;
+    text-align: left;
+    position: relative;
+}
+.blog-details .date-p{
+    color: #444651;
+    margin-bottom: 18px;
+    text-align: left;
+    font-family: Poppins, Arial, Helvetica, Nimbus Sans L, sans-serif;
+    font-size: 11px;
+    line-height: 20px;
+    font-weight: 500;
+    font-style: normal;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.abstract{
+    font-size: 14px;
+    color: #00000073;
+}
+.blog-details:after {
+    content: "";
+    background: #f6f6f6;
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 25px;
+    height: 25px;
+    margin: auto;
+    top: 55%;
+    z-index: 1;
+    transform: rotate(45deg);
+    transition: all .7s;
+}
+.card .img-fluid{
+    position: relative;
+}
+.news-section h1{
+    font-size: 40px;
+    line-height: 36px;
+    font-weight: 600;
+    font-style: normal;
+    margin-bottom: 18px;
+    color: #3e467b;
+}
+.tag-1{
+    font-size: 13px;
+    background: #3e467b;
+    color: #fff;
+    width: fit-content;
+    padding: 4px 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.tag{
+    background: #3e467b;
+    color: #fff;
+    width: fit-content;
+    padding: 4px 10px;
+}
+
+@media only screen and (max-width: 600px){
+    .news-section{
+        padding: 40px 10px 0px;
+    }
+    .news-section h1 {
+        font-size: 29px;
+        line-height: 36px;
+        font-weight: 500;
+        font-style: normal;
+        margin-bottom: 18px;
+        color: #3e467b;
+        text-align: center;
+    }
+}

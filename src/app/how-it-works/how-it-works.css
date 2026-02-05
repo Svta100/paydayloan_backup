@@ -1,0 +1,26 @@
+.how-it-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 650px;
+}
+.how-top-title{
+    text-align: center;
+}
+.how-top-title h1{
+    font-family: 'Poppins';
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+    letter-spacing: 3px;
+}
+.how-top-title p{
+    font-family: 'Poppins';
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+}

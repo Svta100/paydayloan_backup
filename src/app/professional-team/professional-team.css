@@ -1,0 +1,132 @@
+.our-team{
+    background: url(../../../public/assest/image/green-poly-background.jpg) no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 80px 0px;
+}
+.team-desigantion{
+    padding: 25px 20px;
+    background-color: #f6f6f6;
+}
+.team-desigantion h5{
+    font-family: 'Poppins';
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    text-transform: none;
+    text-decoration: none;
+    text-align: center;
+}
+.team-desigantion h6{
+    color: #3e467b;
+    margin-bottom: 0px;
+    text-align: center;
+    font-family: 'Poppins', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.our-team .card{
+    border-radius: 0px;
+    background: transparent;
+    border:0px;
+    filter: drop-shadow(9px 9px 9px #3e467bb8);
+    margin-bottom: 24px;
+}
+.our-team .card img{
+    width: 100%;
+}
+.card-team {
+    position: relative;
+}
+.card-team::after{
+    content: "";
+    background: #3e467bb0;
+    position: absolute;
+    z-index: 1;
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    opacity: 0;
+    left: 0px;
+    transition: all .6s;
+}
+ .card:hover .card-team::after{
+    opacity: 1;
+}
+.team-desigantion{
+    position: relative;
+    transition: all .6s;
+}
+.team-desigantion::after {
+    content: "";
+    background: #f6f6f6;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    width: 25px;
+    height: 25px;
+    margin: auto;
+    top: -13px;
+    z-index: 1;
+    transform: rotate(45deg);
+    transition: all .7s;
+}
+.our-team .card:hover .team-desigantion::after {
+    background: #C2CA5A;
+}
+.our-team .card:hover .team-desigantion{
+    background: #C2CA5A;
+}
+.our-team .card:hover  h6{
+    color: #fff;
+}
+.our-team .card:hover  h5{
+    color: #fff;
+}
+.col-title-team h1{
+    font-size: 40px;
+    font-weight: 300;
+    font-style: normal;
+    color: #ffffff;
+    text-align: center;
+}
+.col-title-team p{
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+    text-align: center;
+    font-family: 'Poppins', Arial, Helvetica, 'Nimbus Sans L', sans-serif;
+    text-transform: uppercase;
+}
+.col-title-team {
+    margin-bottom: 50px;
+}
+
+@media only screen and (max-width:600px){
+    .our-team .card{
+        width: 330px;
+        max-width: 100%;
+        margin: auto;
+        margin-bottom: 24px;
+    }
+    .col-title-team h1 {
+        font-size: 38px;
+        font-weight: 300;
+        font-style: normal;
+        color: #ffffff;
+        text-align: center;
+    }
+    .our-team{
+        padding: 40px 0px;
+    }
+    .col-title-team{
+        margin-bottom: 33px;
+        padding: 0px 1px;
+    }
+}

@@ -1,0 +1,73 @@
+.top-header-content h1{
+    font-family: 'Urbanist';
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+.top-header-content p{
+    font-family: 'Urbanist';
+    font-size: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+}
+.header-top-servies{
+    height: 560px;
+    align-content: center;
+    text-align: center;
+}
+.why-chhose-sect{
+    background: #F3F3F3;
+}
+.why-chhose-sect .card{
+    background: #fff;
+}
+.last-section-ser{
+    background: url(../../../public/assest/image/twitter-background.jpg) no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.last-section-ser h6{
+    color: #ffffff;
+    font-size: 14px;
+}
+.last-section-ser p{
+    font-family: 'Poppins';
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+}
+.last-section-ser::before{
+    margin: auto;
+    content: "";
+    background: #F3F3F3;
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    left: 0px;
+    right: 0px;
+    top: -13px;
+    transform: rotate(-136deg);
+}
+@media only screen and (max-width:600px) {
+    .top-header-content h1{
+        font-family: "Urbanist";
+        font-size: 42px;
+        line-height: 54px;
+        font-weight: normal;
+        font-style: normal;
+        color: #ffffff;
+        letter-spacing: 2px;
+    }
+    .header-top-servies {
+        height: 527px;
+        align-content: center;
+        text-align: center;
+    }
+}

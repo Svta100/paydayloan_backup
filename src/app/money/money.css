@@ -1,0 +1,84 @@
+.money-main-box{
+    width: 100%;
+    padding: 50px 40px 50px 40px;
+    text-align: center;
+    margin: 0 auto;
+    background-color: #ffffff;
+    width: 645px;
+    max-width: 100%;
+    margin-right: 0px;
+}
+.cmsmasters_heading{
+    font-family: 'Poppins';
+    font-size: 28px;
+    line-height: 36px;
+    font-weight: 500;
+    font-style: normal;
+    margin-bottom: 0px;
+}
+.cmsmasters_headingh6{
+    font-size: 14px;
+    font-weight: 600;
+    font-style: normal;
+    color: #3e467b;
+    margin-bottom: 24px;
+}
+label{
+    float: none;
+    width: 100%;
+    padding-right: 0;
+    padding-left: 0;
+    text-align: left;
+    color: #878787;
+    padding-bottom: 3px;
+    font-size: 12px;
+    line-height: 21px;
+    font-weight: 600;
+    font-style: normal;
+    text-transform: uppercase;
+    padding: 10px 0px;
+}
+.moneybox input{
+    background-color: #f6f6f6;
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: normal;
+    font-style: normal;
+    height: 49px;
+    border-radius: 0px;
+    border: 1px solid RGB(118, 118, 118);
+
+}
+.btn-purple{
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-style: normal;
+    border-style: solid;
+    position: relative;
+    z-index: 10;
+    font-size: 14px;
+    line-height: 49px;
+    font-weight: 500;
+    background: #3E467B;
+    color:#fff;
+    height: 49px;
+    padding: 0px 24px;
+    height: 49px;
+    border-radius: 29px;
+    display: inline-block;
+    text-transform: uppercase;
+    transition: all .8s;
+    width: 100%;
+    margin-top: 24px;
+}
+.btn-purple:hover{
+    background: #cddc39;
+}
+.money-from{
+    margin-top: 40px;
+}
+@media only screen and (max-width: 600px) {
+    .money-main-box {  
+        padding: 40px 20px;
+    }
+}

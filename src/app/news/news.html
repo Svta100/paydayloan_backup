@@ -1,0 +1,89 @@
+<section class="how-it-header">
+    <img src="./assest/image/news.jpg" alt="" class="bg-image">
+    <div class="container">
+        <div class="col">
+            <div class="how-top-title">
+                <h1>
+                 Top List  News
+                </h1>
+                <p>
+                    There is top news Realtime
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="news-list">
+    <div class="container">
+        <h1>Top News Story</h1>
+       <div class="col">
+        @if(categoryNameList){
+            <div class="row">
+            <div class="col-lg-8 col-sm-12 col-md-12 col-12">
+                @for (newslist of categoryNameList; track $index) {
+                    <div class="news-main-list">
+                        <a href="{{newslist.url}}" target="_blank">
+                            <div class="main-news-list">
+                                <div class="row">
+                                    <h6 class="count">{{$index+1}}</h6>
+                                    <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                                        <div class="news-image">
+                                            <img src="{{newslist.multimedia[2].url}}" alt="{{newslist.title}}" title="{{newslist.title}}" class="img-fluid">
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                                        <div class="date-publish">
+                                            <h3>{{newslist.created_date | date :'dd/MM/yyyy, hh:mm a'}}</h3>
+                                        </div>   
+                                        <div class="news-heading-and-p">
+                                            <h6>Source: {{newslist.source}} | {{newslist.item_type}} | {{newslist.section}}</h6>
+                                            <h2>{{newslist.title}}</h2>
+                                            <p>{{newslist.abstract}}</p>
+                                            <p class="nameby">Report {{newslist.byline}}</p>
+                                            <p class="tag">{{newslist.des_facet[0]}}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                }
+                @empty {
+                    <h2>News not found</h2>
+                }
+            </div>
+            <div class="col-lg-4 col-sm-12 col-md-12 col-12">
+                <div class="card">
+                    <div class="left-about-side">
+                
+                        <div class="about-cate">
+                            <h5>
+                                About Us
+                            </h5>
+                            <p>
+                                Duis autem vel eum iriure dolor in hendrerit in 
+                                vulputate velit esse molestie consequat, 
+                                vel illum dolore eu feugiat.
+                            </p>
+                            <h5>
+                                Categories
+                            </h5>
+                        </div>        
+                        <div class="allList">
+                            
+                            @for (category of categoryList; track $index) {
+                                <h6 (click)="getLists(category.section)">{{category.display_name}}</h6>
+                            }
+                            @empty {
+                                <h2>News not found</h2>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        }
+       </div>
+    </div>
+</section>
+<app-blog-post></app-blog-post>

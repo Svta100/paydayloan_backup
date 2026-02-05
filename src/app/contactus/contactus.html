@@ -1,0 +1,65 @@
+<section class="contactus-top">
+    <div class="container">
+        <div class="col">
+            <div class="form-title">
+                <h2>Leave a Reply
+                </h2>
+                <p>
+                    For help, use the form below
+                </p>
+            </div>
+            <div class="row from-main">
+                <div class="col-lg-6 col-md-12 col-sm-12 col-12 order-1 order-lg-0">
+                    <form #regData='ngForm' (submit)="submitData(regData)">
+                        <div class="row">
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                                <input type="text" class="form-control" name="fname" placeholder="First Name" ngModel  #firstname='ngModel' required>
+                
+                                @if (firstname.touched && firstname.invalid) {
+                                    <p [ngClass]="!firstname.valid ? 'text-danger pb-3' :'text-success pb-3'">
+                                       Last Name are required
+                                    </p>
+                                 }
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                                <input type="text"  class="form-control" name="lname" placeholder="Last Name" ngModel  #lastname='ngModel' required>
+                                @if (lastname.touched && lastname.invalid) {
+                                   <p [ngClass]="!firstname.valid ? 'text-danger pb-3' :'text-success pb-3'">
+                                      Last Name are required
+                                   </p>
+                                }
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                                <input type="tel"  class="form-control" placeholder="Phone Number" name="phone" ngModel  #phone="ngModel" required>
+                                @if (phone.touched && phone.invalid) {
+                                    <p [ngClass]="!firstname.valid ? 'text-danger pb-3' :'text-success pb-3'"> 
+                                        Phone  are required
+                                    </p>
+                                }
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                                <input type="email"  class="form-control" placeholder="Email Addess" name="email" ngModel  #email="ngModel" required>
+                                @if (email.touched && email.invalid) {
+                                    <p [ngClass]="!firstname.valid ? 'text-danger pb-3' :'text-success pb-3'"> 
+                                        email  are required
+                                    </p>
+                                }
+                            </div>
+                            <div class="col-12">
+                                <textarea placeholder="Message" class="w-100" name="message" ngModel required></textarea>
+                            </div>
+                            <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                               <button type="submit" [disabled]="!regData.valid" [ngClass]="regData.valid ? 'valid' :'invalid' ">Submit</button>
+                               <!-- <button>Submit</button> -->
+                            </div>
+                            
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-6 col-md-12 col-sm-12 col-12">
+                    <img src="./assest/image/contactusimg.png" alt="" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

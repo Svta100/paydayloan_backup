@@ -1,0 +1,339 @@
+.home-banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home-content-left h4{
+    font-family: 'Poppins';
+    font-size: 24px;
+    font-weight: 500;
+    font-style: normal;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+.home-content-left h1{
+    font-family: 'Poppins';
+    font-size: 72px;
+    line-height: 84px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+}
+.home-content-left h5{
+    font-family: 'Poppins';
+    font-size: 28px;
+    line-height: 32px;
+    font-weight: normal;
+    font-style: normal;
+    color: #e5f44e;
+}
+.home-content-left .btn-wrap{
+    display: flex;
+    gap: 24px;
+    margin-top: 40px;
+}
+.btn-lime{
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-style: normal;
+    border-style: solid;
+    position: relative;
+    z-index: 10;
+    font-size: 14px;
+    line-height: 49px;
+    font-weight: 500;
+    background: #cddc39;
+    color:#fff;
+    height: 49px;
+    padding: 0px 24px;
+    height: 49px;
+    border-radius: 29px;
+    display: inline-block;
+    text-transform: uppercase;
+    transition: all .8s;
+}
+.btn-purple{
+    font-family: 'Poppins';
+    font-weight: 600;
+    font-style: normal;
+    border-style: solid;
+    position: relative;
+    z-index: 10;
+    font-size: 14px;
+    line-height: 49px;
+    font-weight: 500;
+    background: #3E467B;
+    color:#fff;
+    height: 49px;
+    padding: 0px 24px;
+    height: 49px;
+    border-radius: 29px;
+    display: inline-block;
+    text-transform: uppercase;
+    transition: all .8s;
+}
+.btn-lime:hover{
+    background: #3E467B;
+}
+.btn-purple:hover{
+    background: #cddc39;
+}
+.features-home .card img{
+    width: 90px;
+    height: 90px;
+    max-width: 100%;
+    margin: auto;
+    margin-bottom: 24px;
+}
+.features-home .card{
+    text-align: center;
+    border: 0px;
+    width: 310px;
+    max-width: 100%;
+    margin: auto;
+}
+.features-home h3{
+    font-size: 24px;
+    line-height: 30px;
+    font-weight: 300;
+    font-style: normal;
+    text-transform: none;
+    color: #212121;
+    margin-bottom: 20px;
+}
+.features-home  p{
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: 400;
+    font-style: normal;
+    color: #878787;
+}
+.features-home a{
+    font-size: 14px;
+    font-weight: 600;
+    font-style: normal;
+    color: #3e467b;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all .5s;
+}
+.features-home a:hover{
+    color: #9ba442;
+}
+.getmoney-right{
+    background: url(../../../public/assest/image/blue-poly-background.jpg) no-repeat;
+    background-size:cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+.getmoney-right h1{
+    font-size: 36px;
+    line-height: 38px;
+    font-weight: normal;
+    font-style: normal;
+    color: #ffffff;
+    text-align: center;
+}
+.getmoney-right p{
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    color: #cddc39;
+    text-align: center;
+}
+.get-money-title{
+    margin-bottom: 60px;
+}
+.fill-application h2{
+    font-size: 36px;
+    line-height: 38px;
+    font-weight: 300;
+    font-style: normal;
+    color: #ffffff;
+    text-align: left;
+    margin-bottom: 24px;
+}
+.fill-application p{
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    color: #cddc39;
+    text-align: left;
+    margin-bottom: 24px;
+}
+.fill-application .btn:hover{
+    background: #fff;
+    background-color: #ffffff;
+    color: #3e467b;
+    border-color: #ffffff;
+}
+.our-maneger{
+    background: #fff;
+
+}
+.Our-manager-content .btn:hover{
+    background: #3E467B;
+    color: #fff;
+    border-color: #3E467B;
+}
+.Our-manager-content{
+    width: 462px;    
+}
+.Our-manager-content h2{
+    font-size: 32px;
+    line-height: 36px;
+    font-weight: 300;
+    font-style: normal;
+    margin-bottom: 18px;
+    color: #212121;
+}
+.Our-manager-content p{
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color: #878787;
+}
+.Receive-your-money{
+    background: url(../../../public/assest/image/green-poly-background.jpg) no-repeat;
+    background-size:cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+.Receive-your-money-content h2{
+    font-size: 32px;
+    line-height: 36px;
+    font-weight: 300;
+    font-style: normal;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+.Receive-your-money-content p{
+    font-size: 14px;
+    line-height: 24px;
+    font-weight: normal;
+    font-style: normal;
+    color: #3e467b;
+}
+.Receive-your-money-content .btn{
+    background: #3e467b;
+}
+.Receive-your-money-content .btn:hover{
+    background: #fff;
+    color: #3e467b;
+}
+.footer-card .card{
+  background: transparent;
+  border: 0px;
+}
+.footer-card .card h2{
+    color: #fff;
+    font-size: 24px;
+    line-height: 30px;
+    font-weight: normal;
+    font-style: normal;
+    text-transform: none;
+    margin-bottom: 24px;
+}   
+.footer-card .card p{
+    color: #878787;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 23px;
+}
+.footer-top-last h1{
+    color: #cddc39;
+    font-size: 48px;
+    font-weight: 800;
+    text-align: right;
+    line-height: normal;
+}
+.footer-top-last .card{
+    text-align: right;
+}
+
+
+
+
+@media only screen and (max-width: 600px) {
+    .home-content-left{
+        padding: 0px 12px 24px;
+    }
+    .home-banner{
+        padding: 40px 0px;
+    }
+    .home-content-left  h4 {
+        font-family: "Poppins";
+        font-size: 20px;
+        font-weight: 500;
+        font-style: normal;
+        color: #ffffff;
+        margin-bottom: 0px;
+    }
+    
+    .cmsmasters_heading {
+        font-family: "Poppins";
+        font-size: 20px;
+        line-height: 36px;
+        font-weight: 500;
+        font-style: normal;
+        margin-bottom: 0px;
+    }
+    .home-content-left h1{
+        font-family: "Poppins";
+        font-size: 40px;
+        line-height: 65px;
+        font-weight: normal;
+        font-style: normal;
+        color: #ffffff;
+    }
+    .home-content-left .btn-wrap {
+        display: flex;
+        gap: 24px;
+        margin-top: 27px;
+        flex-direction: column;
+    }
+    .features-home, .getmoney-right, .our-maneger, .Receive-your-money{
+        padding: 40px 10px;
+    }
+    .features-home .card{
+        margin-bottom: 24px;
+    }
+    .getmoney-right img, .our-maneger img, .Receive-your-money img{
+        width: 200px;
+        height: 199px;
+        max-width: 100%;
+        margin: auto;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 33px;
+    }
+    .Our-manager-content, .fill-application {
+        width: 462px;
+        max-width: 100%;
+        margin-bottom: 0px;
+        text-align: center;
+    }
+    .get-money-title{
+        margin-bottom: 28px;
+    }
+    .Our-manager-content{
+        margin-bottom: 0px;
+    }
+    .footer-top-section{
+        padding: 40px 10px;
+    }
+    .footer-top-last h1{
+        color: #cddc39;
+        font-size: 40px;
+        font-weight: 800;
+        text-align: left;
+        line-height: normal;
+    }
+    
+    
+    .footer-card .card {
+       text-align: left;
+    }
+    
+}
